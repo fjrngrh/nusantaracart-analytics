@@ -6,7 +6,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive_BI-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-> 🔗 **Live Interactive Demo:** [https://nusantaracart-analytics.streamlit.app](https://nusantaracart-analytics.streamlit.app) 
+> 🔗 **Live Interactive Demo:** [https://nusantaracart.streamlit.app](https://nusantaracart.streamlit.app)
 
 ---
 
