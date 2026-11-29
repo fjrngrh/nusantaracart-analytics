@@ -142,5 +142,9 @@ streamlit run app.py
 
 ## 👤 Kontak & Portofolio
 
-Dikembangkan sebagai studi kasus implementasi *Modern Data Analytics & Cross-Functional BI*.  
-Silakan hubungi melalui **LinkedIn** atau buka bagian *Issues* pada repositori ini untuk diskusi lebih lanjut.
+Dikembangkan oleh **Ahmad Fajar Nugraha** sebagai studi kasus implementasi *Modern Data Analytics & Cross-Functional BI*.
+
+* **GitHub:** [github.com/fjrngrh](https://github.com/fjrngrh)
+* **LinkedIn:** [linkedin.com/in/ahmad-fajar-nugraha-b86461228]([https://www.linkedin.com/in/username-linkedin-kamu)](https://www.linkedin.com/in/ahmad-fajar-nugraha-b86461228)
+* **Email:** fajarnugraha29@gmail.com
+* **Live Dashboard:** [nusantaracart.streamlit.app](https://nusantaracart.streamlit.app)
